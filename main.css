@@ -1,0 +1,61 @@
+    body {
+      background-color: rgb(242, 203, 233);
+      background-image: 
+        linear-gradient(to right, rgb(255, 255, 255) 1px, transparent 1px),
+        linear-gradient(to bottom, rgb(255, 255, 255) 1px, transparent 1px);
+        background-size: 40px 40px;
+    }
+    h1 {
+        color: #246401;
+        text-align: center;
+        font-family: 'Manamansalo', sans-serif;
+    }
+    p {
+        text-align: center;
+        font-family: 'LT Shortcake', sans-serif;
+        font-size: 20px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      font-size: 16px;
+      color: white;
+      background-color: #de92e8; /* LinkedIn blue */
+      text-decoration: none;
+      border-radius: 5px;
+      text-align: center;
+      margin: 10px;
+    }
+
+    .profile-pic {
+      display: block;
+      margin: 0 auto 20px auto;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #4ed957;
+
+      transition: transform 0.5s ease;
+}
+
+.profile-pic:hover {
+  transform: scale(1.1) rotate(3deg);
+}
+
+    abbr {
+      background-color: #40d040;
+      color: white;              
+      padding: 2px 4px;         
+      border-radius: 4px;        
+      text-decoration: none;     
+      cursor: help;              
+    }
+
+    #typing {
+      text-align: center;
+      font-weight: bold;
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+    
